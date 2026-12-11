@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Schedule Your Service | Miroir Chic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+  <link rel="stylesheet" href="ServicesStyle.css">
+  <link rel="shortcut icon" href="../favicon.png" type="image/x-icon">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="../index.html#home">Home</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#services">Services</a>
+      <a href="../Contact/contact.html">Contact</a>
+    </nav>
+
+    <a href="../index.html" class="logo">Miroir Chic</a>
+
+    <div class="header-actions">
+      <a href="#" class="login">
+        <span class="login-icon"><i class="fa-solid fa-circle-user" aria-hidden="true"></i></span>
+        Log In
+      </a>
+      <a href="#" class="cart" aria-label="Cart, 0 items">0</a>
+      <a href="../index.html#booking" class="header-book">Book My Session</a>
+    </div>
+  </header>
+
+  <main class="booking-page">
+    <a class="back-link" href="../index.html#services">< <span>Back to services</span></a>
+
+    <section class="booking-content" aria-labelledby="page-title">
+      <p class="service-name">BANG TRIM</p>
+      <h1 id="page-title">Schedule your service</h1>
+      <p class="intro">See available dates and times, and book what works for you.</p>
+
+      <form class="booking-form" action="#" method="post">
+        <div class="filter-row">
+          <label for="staff">Filter by:</label>
+          <select id="staff" name="staff">
+            <option value="all">Staff (All)</option>
+            <option value="chloe">Chloé Dubois</option>
+            <option value="lucian">Lucian Valois</option>
+            <option value="elise">Élise Riveaux</option>
+          </select>
+        </div>
+
+        <div class="date-panel">
+          <label for="appointment-date">Choose a date</label>
+          <input id="appointment-date" name="appointment-date" type="date" required>
+          <p>Available appointment times will appear here.</p>
+          <button type="submit" class="submit-appointment">Schedule Appointment</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="location-section" aria-labelledby="location-title">
+      <div class="location-copy">
+        <p class="service-name">COME BY</p>
+        <h2 id="location-title">Find us</h2>
+        <p class="location-name">IT Academy STEP Georgia</p>
+        <p class="location-description">We look forward to welcoming you. Use the map to plan your visit.</p>
+      </div>
+      <div class="map-frame">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2977.8846963412734!2d44.737945177032024!3d41.72300687510932!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x404473f1e984eb5b%3A0xc9bc4f7477b26c2e!2sIT%20Academy%20STEP%20Georgia!5e0!3m2!1sen!2sge!4v1796997772125!5m2!1sen!2sge"
+          title="Map showing IT Academy STEP Georgia"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
